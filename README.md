@@ -1,4 +1,4 @@
-> **Moved.** Pianono is now the Piano app inside **Sensei** (https://linglab.org/sensei/, code in samuelling/Freehands under `piano/`). This repo's page redirects there; the code below is kept for history.
+> **Moved.** Pianono is now the Piano app inside **Sensei** (https://linglab.org/sensei/, code in samuelling/sensei under `piano/`). This repo's page redirects there; the code below is kept for history.
 
 # Pianono
 

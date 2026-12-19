@@ -1,3 +1,5 @@
+> **Moved.** Pianono is now the Piano app inside **Sensei** (https://linglab.org/sensei/, code in samuelling/Freehands under `piano/`). This repo's page redirects there; the code below is kept for history.
+
 # Pianono
 
 A personal piano trainer that listens to a MIDI keyboard and adapts to the player.
